@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-230316-EB60-EarlierConsecutiveSumAvoidanceForcesInfiniteLimsup",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "0de2ff854498f8c077d253b345678465c806c1da25194e0d71f2168cdedc1404",
+      "source": {
+        "revision": "569590b5c55b01fc9548c05b72ea27525911a0b7",
+        "path": "README.md",
+        "sha256": "620fc0271da31a253b494baa756756f66560448321773ed538787344ed982841",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Page 9, the first assertion in equation (4), on the upper limit of the ratio of each term to its index.",
+        "prior_credit": "Paul Erdős posed the question in Matematikai Lapok and restated it in terms of lower asymptotic density in 1992."
+      },
+      "reading": {
+        "en": {
+          "statement": "Must every sequence satisfying the assumptions obey $\\limsup_{n\\to\\infty}\\frac{a_n}{n}=+\\infty$?",
+          "title": "Erdős Problem 839 on the upper limit of term-to-index ratios when earlier consecutive sums are excluded",
+          "value": "This asks whether excluding earlier consecutive sums forces arbitrarily large ratios of terms to their indices, or equivalently forces lower asymptotic density zero."
+        },
+        "zh": {
+          "statement": "满足这些假设的每个序列是否都满足 $\\limsup_{n\\to\\infty}\\frac{a_n}{n}=+\\infty$？",
+          "title": "Erdős 第 839 题中排除此前连续项之和时项与下标之比的上极限",
+          "value": "这个问题检验排除此前连续项之和的条件是否迫使项与下标之比任意大，等价地检验序列的下渐近密度是否必为零。"
+        }
+      }
+    }
+  }
 }
